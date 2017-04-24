@@ -1,1 +1,8 @@
-Welcome to the Sample wiki!
+# RPA_開発tip集
+
+## Tipsカテゴリ
+1. [カテゴリ名1]  
+
+2. [カテゴリ名2]
+
+3. [カテゴリ名3]  
